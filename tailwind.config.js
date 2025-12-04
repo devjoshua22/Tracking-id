@@ -15,18 +15,20 @@ module.exports = {
       height: {
         '20':'4.5rem',
         'small': '585px',
-        'banner':'300px'
+        'banner':'300px',
+        'deskt': '1285px'
       },
       width: {
         'name':'170px',
         'reply':'419px',
         'small': '780px',
-        'input':'400px',
-        'flex':'510px'
+        'input':'385px',
+        'flex':'510px',
+        'desktop':'1110px'
       },
       screens: {
         'larg':'708px',
-        'larger':'1118px',
+        'larger':'908px',
       },
       colors: {
         aramexRed: '#DC291E',

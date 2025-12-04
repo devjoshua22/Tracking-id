@@ -1,4 +1,5 @@
-const dropMenu = document.getElementById('drop-menu' );
+document.addEventListener("DOMContentLoaded", () => {
+    const dropMenu = document.getElementById('drop-menu' );
 const moblieMenu = document.getElementById('moblie-menu' );
 const trackingInput = document.getElementById('tracking-input');
 const error = document.getElementById('error');
@@ -19,5 +20,7 @@ form.addEventListener('submit', (e)=>{
         trackingInput.classList.add('border-red-600');
         trackingInput.classList.add('outline-red')
         error.classList.remove('hidden')
+        error.classList.add('block')
     }
+})
 })

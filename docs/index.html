@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="output.css">
-    <title>NHZ-TESLA</title>
+    <link rel="shortcut icon" href="img/letter-a.png" type="image/x-icon">
+    <title>Arramex Logistics</title>
 </head>
 <body>
-    <div id="main-container" class=" cursor-default text-gray-900 font-redHat">
+    <div id="main-container" class=" cursor-default text-gray-900 font-redHat w-screen h-full  overflow-hidden">
         <header class="flex justify-between">
            <div id="logo">
             <img src="img/aramex-logo-english.webp" alt="" class="w-name p-3 larg:w-56">
@@ -15,7 +16,7 @@
            <div id="desktop-menu" class=" hidden gap-4 p-3  text-lg font-medium bg-white rounded-md larg:flex ">
             <p class="hover:text-aramexRed  cursor-pointer border-aramexRed hover:border-b"> Ship and track</p>
             <p class=" hover:text-aramexRed  cursor-pointer border-aramexRed hover:border-b">Solutions</p>
-            <p class="hover:text-aramexRed cursor-pointer border-aramexRed hover:border-b">Contact us </p>
+            <a href="About.html"><p class="hover:text-aramexRed cursor-pointer border-aramexRed hover:border-b">About us </p></a>
             </div>
             <div class="hidden text-gray-400 p-3 gap-2 larg:flex">
                 <span class="flex">
@@ -35,7 +36,7 @@
             <div id="drop-menu" class="p-3 w-input h-64 font-medium bg-white rounded-md absolute z-10 hidden">
             <p class="hover:text-aramexRed w-36 p-5 cursor-pointer border-aramexRed hover:border-b"> Ship and track</p>
             <p class=" hover:text-aramexRed w-24 p-5 cursor-pointer border-aramexRed hover:border-b">Solutions</p>
-            <p class="hover:text-aramexRed w-32 p-5 cursor-pointer border-aramexRed hover:border-b">Contact us </p>
+            <a href="About.html"><p class="hover:text-aramexRed w-32 p-5 cursor-pointer border-aramexRed hover:border-b">About us</p></a>
             </div>
            
             <div id="banner" class="z-0 absolute">
@@ -49,10 +50,10 @@
                   <h3 class="text-3xl font-bold text-aramexRed  hidden larg:block"> Track your Shipment </h3>
                 <form action="" class="flex gap-1 align-middle justify-center larg:flex-nowrap ">
             <div>
-                <input type="text" id="tracking-input" placeholder="Type your tracking number here " class="w-80 h-14 outline-none  p-3 shadow-lg shadow-gray-400 rounded border -600 larg:w-reply larg:h-20"> 
+                <input type="text" id="tracking-input" placeholder="Type your tracking number here " class="w-72 h-14 outline-none  p-3 shadow-lg shadow-gray-400 rounded border -600 larg:w-input larg:h-20"> 
                 <small class="text-red-700 hidden" id="error">Tracking number incorrect</small>
             </div>
-                <button type="submit" class="bg-aramexRed p-3 text-white font-medium rounded w-20 hover:bg-red-800 larg:h-20 "> Track </button>
+                <button type="submit" class="bg-aramexRed  text-white font-medium rounded w-20 hover:bg-red-800 h-14 larg:h-20 "> Track </button>
             </form>
             <div class="-ml-3 p-4 font-medium text-gray-700 ">
                 <p class="text-center larg:text-left">Enter multiple tracking numbers with a space or comma.
@@ -66,7 +67,7 @@
             </div>
             </div>
         </main>
-       <section id="services"  class="bg-gray-200 flex flex-wrap gap-4 justify-center align-middle p-3 pt-10 ">
+       <section id="services"  class="bg-gray-200 flex flex-wrap gap-4 justify-center align-middle p-3 pt-10 w-screen">
         <div id="shipment" class=" w-input bg-white rounded-md flex flex-wrap align-middle justify-center p-3 ">
             <p class=" text-xl font-bold text-aramexRed">Send Shipment</p>
             <img src="img/delivery.png" alt="" class=" px-32 " >
@@ -83,25 +84,25 @@
             <p class="text-gray-600 ">Let's get you the right help</p>
         </div>
        </section>
-       <section id="goals" class="flex flex-wrap align-middle justify-center gap-6 mt-2  larger:flex-nowrap ">
-        <h2 class="text-2xl larg:text-center larg:w-full larg:text-3xl larg:absolute">Delivery unlimited</h2>
+       <section id="goals" class="w-screenflex flex-wrap align-middle justify-center gap-6 mt-2  larger:flex-nowrap ">
+        <h2 class="text-2xl text-center text-gray-700 larg:w-full larg:text-3xl larg:absolute larg:-mt-12">Delivery unlimited</h2>
         <div id="" class="flex flex-wrap align-middle justify-center gap-2 text-gray-700 larg:mt-14">
             <img src="img/bitmap.webp" alt="" class="h-40 rounded-full"> 
-            <p class="w-full text-center ">Sustainable logistics</p>
-            <p class="w-reply text-center text-gray-500 font-light text-sm">As a premier logistics company in the UAE, we are committed to sustainable logistics, reducing environmental impact and maximizing efficiency. Our innovative solutions promote eco-friendly operations for a greener future.</p>
+            <p class="w-screen text-center ">Sustainable logistics</p>
+            <p class="w-input text-center text-gray-500 font-light text-sm">As a premier logistics company in the UAE, we are committed to sustainable logistics, reducing environmental impact and maximizing efficiency. Our innovative solutions promote eco-friendly operations for a greener future.</p>
         </div>
             <div id="" class="flex flex-wrap align-middle justify-center gap-2 text-gray-700 larg:mt-14">
             <img src="img/img-why@2x.webp" alt="" class="h-40 rounded-full"> 
-            <p class="w-full text-center ">Flexible solutions</p>
-            <p class="w-reply text-center text-gray-500 font-light text-sm">We offer flexible logistics solutions tailored to diverse needs. From customized shipping to scalable services, we adapt to your business, ensuring seamless and efficient operations.</p>
+            <p class="w-screen text-center ">Flexible solutions</p>
+            <p class="w-[375px] text-center text-gray-500 font-light text-sm">We offer flexible logistics solutions tailored to diverse needs. From customized shipping to scalable services, we adapt to your business, ensuring seamless and efficient operations.</p>
         </div>
         <div id="" class="flex flex-wrap align-middle justify-center gap-2 text-gray-700 larg:mt-14">
             <img src="img/img-header.webp" alt="" class="h-40 rounded-full"> 
-            <p class="w-full text-center ">Supply chain resilience</p>
-            <p class="w-reply text-center text-gray-500 font-light text-sm">Aramex enhances supply chain resilience with advanced technologies and robust strategies. Our proactive approach ensures uninterrupted operations, even amid unforeseen challenges.</p>
+            <p class="w-screen text-center ">Supply chain resilience</p>
+            <p class="w-input text-center text-gray-500 font-light text-sm">Aramex enhances supply chain resilience with advanced technologies and robust strategies. Our proactive approach ensures uninterrupted operations, even amid unforeseen challenges.</p>
         </div>
        </section>
-       <section id="find-us" class="flex text-gray-900 mt-2 flex-wrap larg:flex-nowrap">
+       <section id="find-us" class="flex text-gray-700 mt-2 flex-wrap larg:flex-nowrap">
         <div class="p-5">
             <h1 class="text-2xl font-bold p-2">Find us around the world</h1>
             <p class="font-light">With our vast global network, we are always within reach. We guarantee seamless and efficient express delivery, freight forwarding, and logistics solutions no matter where you are in the world.</p>
@@ -111,10 +112,10 @@
        </div>
        </section>
        
-        <footer class="bg-black p-4 rounded larg:flex gap-10">
+        <footer class="bg-black p-4 rounded larg:flex justify-between larg:h-28">
             <img src="img/group-11195.png" alt="" class="p-2 w-44  larg:h-20">
-           <div class="text-aramexRed ">
-            <p class="p-2 border-b border-gray-600 larg:border-none cursor-pointer larg:hover:text-white "> About Aramex</p>
+           <div class="text-aramexRed larg:flex">
+            <a href="About.html"> <p class="p-2 border-b border-gray-600 larg:border-none cursor-pointer larg:hover:text-white "> About Aramex</p></a>
             <p class="p-2 border-b border-gray-600 larg:border-none cursor-pointer larg:hover:text-white">Terms Of Use</p>
             <p class="p-2 border-b border-gray-600 larg:border-none cursor-pointer larg:hover:text-white">Terms And Conditions</p>
             <p class="p-2 border-b border-gray-600 larg:border-none cursor-pointer larg:hover:text-white">Cookie Policy</p>
@@ -132,8 +133,8 @@
            <div id="copyright" class="larg:hidden" >
             <p class="text-white text-xs">© Arramex 2025. All rights reserved.</p>
            </div>
-
         </footer>
+
     </div>
     <script src="sandbox.js"></script>
 </body>
